@@ -1,3 +1,5 @@
+[![Rocko LoRA Studio](https://raw.githubusercontent.com/aivrar/rocko-lora-studio/main/docs/assets/hero.png)](https://agentrocko.com/)
+
 # Rocko LoRA Studio Wiki
 
 **Rocko LoRA Studio** is a community **Rocko App** (`agent-rocko-app`) wrapping [`ostris/ai-toolkit`](https://github.com/ostris/ai-toolkit) (MIT) for **Flux**, **Wan 2.1**, and **SDXL** LoRA training inside an isolated GPU runtime.
@@ -32,3 +34,10 @@ Nothing auto-downloads at runtime. When you are ready to train on GPU (recommend
 
 ## Tool Reference
 `dataset_list`, `dataset_get`, `dataset_save`, `plan_list`, `plan_save`, `preflight`, `train_lora`, `run_list`, `runtime_status`.
+
+---
+
+## Agent Rocko Ecosystem
+
+- **Core Workspace:** [Agent Rocko](https://github.com/aivrar/AgentRocko) · [agentrocko.com](https://agentrocko.com/) · [User Manual](https://agentrocko.com/manual/) · [Windows `.exe` Releases](https://github.com/aivrar/AgentRocko/releases/latest)
+- **All 7 Official Rocko Apps:** [Rocko App Manager](https://github.com/aivrar/rocko-app-manager) · [Rocko DAW](https://github.com/aivrar/rocko-daw) · [Rocko 3D Studio](https://github.com/aivrar/rocko-3d-studio) · [Rocko LoRA Studio](https://github.com/aivrar/rocko-lora-studio) · [Rocko Talking Studio](https://github.com/aivrar/rocko-talking-studio) · [Rocko Torrent](https://github.com/aivrar/rocko-torrent) · [Rocko Train Studio](https://github.com/aivrar/rocko-train-studio)
